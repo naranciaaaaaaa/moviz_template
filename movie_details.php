@@ -10,9 +10,9 @@ if (isset($_GET["id"])) {
 
 <div class="container px-4 py-5">
     <?php if ($movie) : ?>
-        <h1><?= $movie["title"] ?></h1>
-        <p><strong>Date de sortie :</strong> <?= $movie["release_date"] ?></p>
-        <p><?= $movie["summary"] ?></p>
+        <h1><?= htmlspecialchars($movie["title"]) ?></h1>
+        <p><strong>Date de sortie :</strong> <?= htmlspecialchars($movie["release_date"]) ?></p>
+        <p><?= htmlspecialchars($movie["summary"]) ?></p>
     <?php else : ?>
         <h1>Film introuvable</h1>
     <?php endif; ?>
